@@ -1,0 +1,12 @@
+.root {
+  -fx-font-size: 13px;
+} /* keep base font readable */
+.label {
+  -fx-text-fill: #222222;
+} /* dark labels on light theme */
+.button {
+  -fx-background-radius: 6;
+} /* soften button corners */
+.text-area {
+  -fx-control-inner-background: #ffffff;
+} /* white text area */
